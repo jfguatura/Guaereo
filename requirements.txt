@@ -1,9 +1,8 @@
-streamlit
+streamlit>=1.35
 streamlit-autorefresh
-streamlit-folium
+streamlit-folium>=0.20
 pandas
 requests
 airportsdata
-geopy
 folium
 tzdata
